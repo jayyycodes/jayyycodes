@@ -65,7 +65,6 @@
 
 </details>
 
-*(Swap in direct repository & live demo links on the three project headings above before pushing.)*
 
 ---
 
